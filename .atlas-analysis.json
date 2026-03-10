@@ -1,0 +1,128 @@
+{
+  "projectType": "saas",
+  "projectName": "OpenPanel",
+  "projectDescription": "Open-source web and product analytics platform with self-hosting capabilities, session replay, and real-time dashboards.",
+  "theme": "mint",
+  "primaryColor": "#848484",
+  "lightColor": "#101010",
+  "darkColor": "#c1c1c1",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Tracking",
+            "pages": [
+              "tracking/overview",
+              "tracking/events",
+              "tracking/users",
+              "tracking/session-replay",
+              "tracking/revenue",
+              "tracking/consent"
+            ]
+          },
+          {
+            "group": "SDKs",
+            "pages": [
+              "sdks/overview",
+              "sdks/web",
+              "sdks/javascript",
+              "sdks/nextjs",
+              "sdks/react",
+              "sdks/vue",
+              "sdks/astro",
+              "sdks/nuxt",
+              "sdks/react-native",
+              "sdks/swift",
+              "sdks/kotlin",
+              "sdks/python",
+              "sdks/ruby",
+              "sdks/rust"
+            ]
+          },
+          {
+            "group": "Dashboard",
+            "pages": [
+              "dashboard/overview",
+              "dashboard/charts",
+              "dashboard/funnels",
+              "dashboard/cohorts",
+              "dashboard/notifications"
+            ]
+          },
+          {
+            "group": "Self-Hosting",
+            "pages": [
+              "self-hosting/overview",
+              "self-hosting/docker-compose",
+              "self-hosting/kubernetes",
+              "self-hosting/coolify",
+              "self-hosting/dokploy",
+              "self-hosting/environment-variables",
+              "self-hosting/upgrading"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/overview",
+              "api/authentication",
+              "api/rate-limits"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/track",
+              "api/identify",
+              "api/export",
+              "api/insights",
+              "api/manage"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Real-time event tracking and analytics",
+    "Session replay with privacy controls",
+    "Funnels and cohort analysis",
+    "User profiles and segmentation",
+    "A/B testing and variant tracking",
+    "Custom dashboards and charts",
+    "Smart notifications and alerts",
+    "Cookieless tracking",
+    "Self-hosting support",
+    "Multi-platform SDKs (Web, Mobile, Server)"
+  ],
+  "publicApiSurface": [
+    "POST /track - Track events",
+    "POST /track (identify) - Identify users",
+    "POST /track (increment) - Increment properties",
+    "POST /track (decrement) - Decrement properties",
+    "GET /export - Export analytics data",
+    "GET /insights - Query analytics insights",
+    "POST /manage - Manage projects and clients",
+    "@openpanel/web - Web SDK",
+    "@openpanel/nextjs - Next.js SDK",
+    "@openpanel/sdk - JavaScript SDK",
+    "@openpanel/react-native - React Native SDK",
+    "Swift SDK - iOS tracking",
+    "Kotlin SDK - Android tracking"
+  ]
+}
